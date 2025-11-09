@@ -1,6 +1,7 @@
 ## Calculator Project
 
 This project implements a simple Calculator class in Java. The calculator sums positive integers, can reset to zero, and throws an exception for negative values. GitHub Copilot was used to assist in writing some method implementations and explanations.
+
 ### Calculator.java
 ```java
 public class Calculator {
@@ -51,4 +52,4 @@ public void add(int value) {
     }
     this.total += value;
 }
-```                                 
+```                     
